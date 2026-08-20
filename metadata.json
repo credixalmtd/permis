@@ -1,0 +1,6 @@
+{
+  "name": "PERMIS DIGITAL",
+  "description": "Plateforme numérique complète de demande, d'instruction administrative, de paiement et de vérification des permis en ligne avec QR Code.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
